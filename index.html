@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Claw Machine</title>
+    
+    <!-- Pixel-perfect font from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    
+    <!-- MAIN GAME CONTAINER -->
+    <div class="game-container">
+        
+        <!-- HEADER SECTION -->
+        <div class="header">
+            <div class="pixel-border-top"></div>
+            
+            <!-- Title and Restart Button Side by Side -->
+            <div class="title-row">
+                <h1 class="pixel-title">MY FEELINGS<br>IN A CLAW MACHINE</h1>
+                
+                <!-- Restart Button beside title -->
+                <button class="pixel-btn-restart" id="restartBtn" title="Restart Game">
+                    ⟳
+                </button>
+            </div>
+            
+            <div class="pixel-border-bottom"></div>
+        </div>
+        
+        <!-- MACHINE AREA - Contains claw and plushies -->
+        <div class="machine-wrapper">
+            <div class="machine-area" id="machineArea">
+                
+                <!-- Pixel-style corner decorations -->
+                <div class="corner corner-tl"></div>
+                <div class="corner corner-tr"></div>
+                <div class="corner corner-bl"></div>
+                <div class="corner corner-br"></div>
+                
+                <!-- CLAW - Created by JavaScript -->
+                
+                <!-- PLUSHIES - 5 Neatly Arranged -->
+                <div class="plushies-container" id="plushiesContainer">
+                    
+                    <!-- PLUSHY 1 - Pink Bear (Left) -->
+                    <div class="plushy" id="plushy-1" data-name="Happy Valentine's Day!" data-message="Happy Valentine's Day, my forever valentine! I love you, baby.">
+                        <div class="plushy-square">
+                            <img src="pixel2.png" alt="Pink Bear">
+                        </div>
+                    </div>
+                    
+                    <!-- PLUSHY 2 - Purple Bunny -->
+                    <div class="plushy" id="plushy-2" data-name="Happy Valentine's Day!" data-message="We might not celebrate Valentine's day together, but my heart is always with you, my love.">
+                        <div class="plushy-square">
+                            <img src="pixel3.png" alt="Purple Bunny">
+                        </div>
+                    </div>
+                    
+                    <!-- PLUSHY 3 - Love Heart (Center) -->
+                    <div class="plushy" id="plushy-3" data-name="Happy Valentine's Day!" data-message="My heart aches to be with you. I miss you everyday, and I hope to see you soon, love.">
+                        <div class="plushy-square">
+                            <img src="pixel4.png" alt="Love Heart">
+                        </div>
+                    </div>
+                    
+                    <!-- PLUSHY 4 - Blue Puppy -->
+                    <div class="plushy" id="plushy-4" data-name="Happy Valentine's Day!" data-message="You are the prettiest Valentine’s gift I’ve been receiving for the past three years of my life.">
+                        <div class="plushy-square">
+                            <img src="pixel5.png" alt="Blue Puppy">
+                        </div>
+                    </div>
+                    
+                    <!-- PLUSHY 5 - Orange Cat (Right) -->
+                    <div class="plushy" id="plushy-5" data-name="Happy Valentine's Day!" data-message="Just so you know, even under a microscope, I wouldn’t find anyone better than you.">
+                        <div class="plushy-square">
+                            <img src="pixel6.png" alt="Orange Cat">
+                        </div>
+                    </div>
+                    
+                </div>
+                
+            </div>
+        </div>
+        
+        <!-- CONTROL PANEL -->
+        <div class="control-panel">
+            <div class="controls">
+                <button class="pixel-btn pixel-btn-left" id="leftBtn">
+                    <span class="btn-icon">◄</span>
+                    <span class="btn-text">LEFT</span>
+                </button>
+                <button class="pixel-btn pixel-btn-grab" id="grabBtn">
+                    <span class="btn-icon">♥</span>
+                    <span class="btn-text">GRAB</span>
+                </button>
+                <button class="pixel-btn pixel-btn-right" id="rightBtn">
+                    <span class="btn-icon">►</span>
+                    <span class="btn-text">RIGHT</span>
+                </button>
+            </div>
+            <div class="instructions">USE ARROW KEYS OR BUTTONS</div>
+        </div>
+        
+        <!-- MESSAGE CONTAINER -->
+        <div class="message-overlay" id="messageContainer" style="display: none;">
+            <div class="message-box">
+                <!-- Plushy image shown here -->
+                <div class="message-plushy-img" id="messagePlushyImg"></div>
+                
+                <!-- Message text -->
+                <div class="message-text" id="messageText"></div>
+                
+                <!-- Close button - removes plushy immediately -->
+                <button class="pixel-btn pixel-btn-close" id="closeBtn">
+                    <span class="btn-text">CLOSE</span>
+                </button>
+            </div>
+        </div>
+        
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
